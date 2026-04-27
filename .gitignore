@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+
+# Environment variables (Crucial for security)
+.env
+.env.local
+.env.production
+
+# OS metadata
+.DS_Store
